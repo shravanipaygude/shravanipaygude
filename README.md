@@ -42,7 +42,7 @@ Welcome to my GitHub profile! I'm an Information Technology student passionate a
 
 <!-- profilescape:start -->
 
-<img src="https://raw.githubusercontent.com/shravanipaygude/shravanipaygude/profilescape-output/grid-dark.svg" alt="Contribution grid: 165 contributions in the last 12 months" width="100%" />
+<img src="https://raw.githubusercontent.com/shravanipaygude/shravanipaygude/profilescape-output/grid-dark.svg" alt="Contribution grid: 166 contributions in the last 12 months" width="100%" />
 
 <!-- profilescape:end -->
 
