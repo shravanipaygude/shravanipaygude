@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hey there! 👋 I'm Shravani
 
-<!--
-**shravanipaygude/shravanipaygude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Student | Full-Stack Developer | Frontend Enthusiast | Exploring AI/ML
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an Information Technology student passionate about building web applications, exploring new technologies and solving real-world problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💫 About Me
+
+- 🎓 Information Technology student.
+- 💻 Full-stack development experience with a stronger interest in frontend development.
+- 🎨 Interested in building responsive, intuitive and user-friendly interfaces.
+- 🤖 Currently exploring Artificial Intelligence and Machine Learning.
+- 🧠 Have worked on two AI-based projects.
+- 🌱 Always learning, experimenting and improving my development skills.
+- 🤝 Interested in open-source contributions and collaborative development.
+
+## 💻 Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+
+**Backend & Database**
+- Node.js
+- Express.js
+- MongoDB
+- PostgreSQL
+
+**Programming Languages**
+- Java
+- Python
+- JavaScript
+
+**Tools & Platforms**
+- Git & GitHub
+- VS Code
+- Vite
+- Postman
+
+## 🌍 Open Source Contributions
+
+### BreakLab
+**[PR #67 – Accept trailing slashes in hash routes](https://github.com/d1vyom/BreakLab/pull/67)** · <img src="https://img.shields.io/badge/Merged-success?style=flat-square" alt="Merged"/>
+
+- Improved hash-based route handling to support trailing slashes.
+- Added Playwright regression tests for valid and invalid routes.
+- Contributed to an existing React and TypeScript codebase.
+
+## 📚 Currently Learning
+
+- Artificial Intelligence & Machine Learning
+- Frontend development and UI/UX
+- Data Structures and Algorithms
+- Open-source development
+
+## 🤝 Let's Connect
+
+I'm always open to learning, collaborating and connecting with fellow developers!
+
+- GitHub: [@shravanipaygude](https://github.com/shravanipaygude)
+- LinkedIn: [[Add your LinkedIn URL](https://www.linkedin.com/in/shravanipaygude)]
+- Portfolio: [Add your portfolio URL]
+
+---
+
+⭐ Thanks for visiting my profile!
