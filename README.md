@@ -10,58 +10,112 @@
   
 
 
+
 <div align="center">
 
-<!-- ANIMATED INTRO -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:D8B4FE,100:FF8FAB&height=130&section=header&text=WELCOME%20TO%20MY%20SPACE&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
+<!-- TOP HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17151D,45:9D668A,100:E9A9CA&height=115&section=header&text=SHRAVANI'S%20DIGITAL%20SPACE&fontSize=27&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=23&duration=2800&pause=800&color=FF8FC7&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Shravani+%E2%99%A1;Frontend+Developer+%F0%9F%8E%80;Full-Stack+Explorer+%E2%9C%A8;Currently+exploring+AI%2FML+%F0%9F%A4%96" />
+<!-- NAVIGATION -->
+<p>
+<a href="#about-me">ABOUT</a> &nbsp; ✦ &nbsp;
+<a href="#tech-stack">TECH STACK</a> &nbsp; ✦ &nbsp;
+<a href="#projects">PROJECTS</a> &nbsp; ✦ &nbsp;
+<a href="#contact">CONTACT</a>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=500&size=19&duration=3000&pause=1000&color=E9A9CA&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Shravani.;Developer+%7C+Creative+Mind.;Building+things+for+the+digital+world." alt="Typing introduction"/>
 
 <br/>
 
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="75"/>
+<table width="95%" border="1" bordercolor="#9D668A" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#9D668A" align="left" height="32">
+<font color="#FFFFFF" size="2">
+&nbsp; ● &nbsp; ● &nbsp; ● &nbsp; WELCOME.exe
+</font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#17151D" align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/IT%20STUDENT-FF8FAB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FRONTEND%20LOVER-CBA6F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/TECH%20ENTHUSIAST-FFB7D5?style=for-the-badge"/>
-</p>
+<br/>
 
-<p>
-Welcome to my little corner of the internet! ♡<br/>
-I'm an Information Technology student passionate about<br/>
-building web applications, exploring new technologies<br/>
-and solving real-world problems through code.
-</p>
+<font color="#E9A9CA" size="2">01 / INTRODUCTION</font>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="85%"/>
+<h1>Hey there, I'm Shravani.</h1>
+
+<font color="#C9B4DC">
+IT STUDENT &nbsp; / &nbsp; FULL-STACK DEVELOPER &nbsp; / &nbsp; FRONTEND ENTHUSIAST
+</font>
 
 <br/><br/>
 
-<!-- ABOUT ME -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FFB7D5,100:CBA6F7&height=65&text=✿%20ABOUT%20ME%20✿&fontSize=25&fontColor=ffffff" width="85%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E9A9CA&height=2&section=header" width="75%"/>
 
 <br/>
 
-<table width="90%">
-<tr>
-<td align="center" width="20%">
-<img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="90"/>
+<p>
+Welcome to my digital space. I'm an Information Technology student<br/>
+interested in building web applications, exploring new technologies<br/>
+and solving real-world problems through code.
+</p>
+
+<br/>
+
+<font color="#E9A9CA" size="2">✦ DESIGNING · DEVELOPING · DISCOVERING ✦</font>
+
+<br/><br/>
 </td>
-<td align="left">
+</tr>
+</table>
 
-🎓 &nbsp; Information Technology student.
+<br/>
 
-💻 &nbsp; Full-stack development experience with a stronger interest in frontend development.
+<!-- ABOUT ME -->
+<a id="about-me"></a>
 
-🎨 &nbsp; Interested in building responsive, intuitive and user-friendly interfaces.
+<table width="95%" border="1" bordercolor="#B9A0D0" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#B9A0D0" height="32">
+<font color="#17151D"><b>&nbsp; 02 / ABOUT_ME.txt</b></font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#1C1A23" align="left">
 
-🤖 &nbsp; Currently exploring Artificial Intelligence and Machine Learning.
+<br/>
 
-🌱 &nbsp; Always learning, experimenting and improving my development skills.
+<h2>&nbsp; A little about me.</h2>
 
-🤝 &nbsp; Interested in open-source contributions and collaborative development.
+<table width="100%" cellpadding="8">
+<tr>
+<td width="12%" align="center"><font color="#E9A9CA">01</font></td>
+<td>Information Technology student.</td>
+</tr>
+<tr>
+<td align="center"><font color="#E9A9CA">02</font></td>
+<td>Full-stack development experience with a stronger interest in frontend development.</td>
+</tr>
+<tr>
+<td align="center"><font color="#E9A9CA">03</font></td>
+<td>Interested in building responsive, intuitive and user-friendly interfaces.</td>
+</tr>
+<tr>
+<td align="center"><font color="#E9A9CA">04</font></td>
+<td>Currently exploring Artificial Intelligence and Machine Learning.</td>
+</tr>
+<tr>
+<td align="center"><font color="#E9A9CA">05</font></td>
+<td>Always learning, experimenting and improving my development skills.</td>
+</tr>
+<tr>
+<td align="center"><font color="#E9A9CA">06</font></td>
+<td>Interested in open-source contributions and collaborative development.</td>
+</tr>
+</table>
 
+<br/>
 </td>
 </tr>
 </table>
@@ -69,29 +123,58 @@ and solving real-world problems through code.
 <br/>
 
 <!-- TECH STACK -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:CBA6F7,100:FF8FAB&height=65&text=🎀%20MY%20TECH%20WORLD%20🎀&fontSize=25&fontColor=ffffff" width="85%"/>
+<a id="tech-stack"></a>
 
-<br/><br/>
-
-### 💗 FRONTEND
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=light"/>
-
-### 💜 BACKEND & DATABASE
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=light"/>
-
-### 🌷 PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=light"/>
-
-### ✨ TOOLS & PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman&theme=light"/>
+<table width="95%" border="1" bordercolor="#D98DB5" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#D98DB5" height="32">
+<font color="#17151D"><b>&nbsp; 03 / TECH_STACK.exe</b></font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#17151D" align="center">
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FAB,50:D8B4FE,100:F8BBD0&height=100&section=footer&text=THANKS%20FOR%20VISITING%20%E2%99%A1&fontSize=20&fontColor=ffffff" width="100%"/>
+<font color="#E9A9CA" size="2">01 — FRONTEND DEVELOPMENT</font>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
+
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3B3443&height=1&section=header" width="80%"/>
+
+<br/><br/>
+<font color="#B9A0D0" size="2">02 — BACKEND & DATABASE</font>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark"/>
+
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3B3443&height=1&section=header" width="80%"/>
+
+<br/><br/>
+<font color="#E9A9CA" size="2">03 — PROGRAMMING LANGUAGES</font>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark"/>
+
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3B3443&height=1&section=header" width="80%"/>
+
+<br/><br/>
+<font color="#B9A0D0" size="2">04 — TOOLS & PLATFORMS</font>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman&theme=dark"/>
+
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9A9CA,50:9D668A,100:17151D&height=100&section=footer&text=END%20OF%20TRANSMISSION&fontSize=18&fontColor=FFFFFF" width="100%"/>
+
+<font color="#B9A0D0" size="2">© 2026 SHRAVANI'S DIGITAL SPACE · MADE WITH CURIOSITY ♡</font>
 
 </div>
 
