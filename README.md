@@ -61,7 +61,7 @@ Welcome to my GitHub profile! I'm an Information Technology student passionate a
 I'm always open to learning, collaborating and connecting with fellow developers!
 
 - GitHub: [@shravanipaygude](https://github.com/shravanipaygude)
-- LinkedIn: [[Add your LinkedIn URL](https://www.linkedin.com/in/shravanipaygude)]
+- LinkedIn: [[shravanipaygude](https://www.linkedin.com/in/shravanipaygude)]
 - Portfolio: [Add your portfolio URL]
 
 ---
