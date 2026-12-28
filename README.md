@@ -41,6 +41,9 @@ Welcome to my GitHub profile! I'm an Information Technology student passionate a
 - Postman
 
 <!-- profilescape:start -->
+
+<img src="https://raw.githubusercontent.com/shravanipaygude/shravanipaygude/profilescape-output/grid-dark.svg" alt="Contribution grid: 165 contributions in the last 12 months" width="100%" />
+
 <!-- profilescape:end -->
 
 ## 🌍 Open Source Contributions
