@@ -18,16 +18,26 @@ jobs:
           readme: README.md
           animate: true
           modes: dark
+          
           config: |
             {
               "theme": "github",
               "colors": {
-                "empty": "#27202D",
-                "accentA": "#F9C5DD",
-                "accentB": "#94164D",
-                "panel": "#17131B",
-                "border": "#493044",
-                "text": "#FCE7F3",
-                "muted": "#D8B4FE"
+                "empty": "#211522",
+                "accentA": "#FF4FA3",
+                "accentB": "#B00050",
+                "panel": "#1B1020",
+                "border": "#63304E",
+                "text": "#FFF0F7",
+                "muted": "#E3A6CB"
+              },
+              "darkColors": {
+                "empty": "#211522",
+                "accentA": "#FF4FA3",
+                "accentB": "#B00050",
+                "panel": "#1B1020",
+                "border": "#63304E",
+                "text": "#FFF0F7",
+                "muted": "#E3A6CB"
               }
             }
