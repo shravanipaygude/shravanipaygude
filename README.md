@@ -40,6 +40,9 @@ Welcome to my GitHub profile! I'm an Information Technology student passionate a
 - Vite
 - Postman
 
+<!-- profilescape:start -->
+<!-- profilescape:end -->
+
 ## 🌍 Open Source Contributions
 
 ### BreakLab
