@@ -1,3 +1,13 @@
+
+<div align="center">
+  <img
+    src="assets/Shravani%E2%80%99s%20Pixel%20Digital%20Space.png"
+    width="100%"
+    alt="Shravani's Digital Space"
+  />
+</div>
+
+  
 # Hey there! 👋 I'm Shravani
 
 ### IT Student | Full-Stack Developer | Frontend Enthusiast | Exploring AI/ML
