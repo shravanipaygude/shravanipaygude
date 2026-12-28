@@ -12,32 +12,54 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
       - uses: chethandvg/profilescape-grid@v1
         with:
+          username: shravanipaygude
           readme: README.md
           animate: true
           modes: dark
-          
+
           config: |
             {
               "theme": "github",
+
               "colors": {
-                "empty": "#211522",
-                "accentA": "#FF4FA3",
-                "accentB": "#B00050",
-                "panel": "#1B1020",
+                "bg": "#130B13",
+                "panel": "#1B101C",
+                "panelAlt": "#291426",
                 "border": "#63304E",
                 "text": "#FFF0F7",
-                "muted": "#E3A6CB"
+                "muted": "#E3A6CB",
+                "faint": "#C48EAD",
+
+                "empty": "#24101D",
+                "accentA": "#E60063",
+                "accentB": "#FF8FC8",
+
+                "success": "#FF80BD",
+                "chipBg": "#32152A",
+                "grid": "#63304E",
+                "gridOpacity": 0.35,
+                "glowOpacity": 0.35
               },
+
               "darkColors": {
-                "empty": "#211522",
-                "accentA": "#FF4FA3",
-                "accentB": "#B00050",
-                "panel": "#1B1020",
-                "border": "#63304E",
-                "text": "#FFF0F7",
-                "muted": "#E3A6CB"
+                "bg": "#130B13",
+                "panel": "#1B101C",
+                "panelAlt": "#291426",
+                "empty": "#24101D",
+                "accentA": "#E60063",
+                "accentB": "#FF8FC8"
+              },
+
+              "options": {
+                "grid": {
+                  "weeks": 53,
+                  "cellSize": 20,
+                  "style": "rain",
+                  "hideStats": false
+                }
               }
             }
