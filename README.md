@@ -138,7 +138,7 @@ and solving real-world problems through code.
 
 <!-- profilescape:start -->
 
-<img src="https://raw.githubusercontent.com/shravanipaygude/shravanipaygude/profilescape-output/grid-dark.svg" alt="Contribution grid: 174 contributions in the last 12 months" width="100%" />
+<img src="https://raw.githubusercontent.com/shravanipaygude/shravanipaygude/profilescape-output/grid-dark.svg" alt="Contribution grid: 177 contributions in the last 12 months" width="100%" />
 
 <!-- profilescape:end -->
 
