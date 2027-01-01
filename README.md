@@ -7,10 +7,6 @@
   />
 </div>
 
-  
-
-
-
 <!-- NEW INTRO SECTION -->
 
 <div align="center">
@@ -55,33 +51,109 @@ and solving real-world problems through code.
 
 <br/>
 
-<!-- ABOUT ME -->
+<!-- ABOUT ME / INTEREST GRID -->
 
 <a id="about-me"></a>
 
-<table width="100%" border="1" bordercolor="#B9A0D0" cellpadding="0" cellspacing="0">
+<table width="100%" border="1" bordercolor="#D98DB5" cellpadding="0" cellspacing="0">
 <tr>
-<td bgcolor="#B9A0D0" height="32">
-<font color="#17151D"><b>&nbsp; 02 / ABOUT_ME.txt</b></font>
+<td bgcolor="#D98DB5" align="left" height="32">
+<font color="#17151D"><b>&nbsp; 02 / INTEREST_AND_FOCUS.exe</b></font>
 </td>
 </tr>
 <tr>
-<td bgcolor="#1C1A23" align="left">
+<td bgcolor="#17151D" align="center">
 
 <br/>
 
-<h2> A little about me.</h2>
+<h2>A little about what drives me.</h2>
 
-<table width="100%" cellpadding="8">
-<tr><td><font color="#E9A9CA">01</font></td><td>🎓 Information Technology student.</td></tr>
-<tr><td><font color="#E9A9CA">02</font></td><td>💻 Full-stack development experience with a stronger interest in frontend development.</td></tr>
-<tr><td><font color="#E9A9CA">03</font></td><td>🎨 Interested in building responsive, intuitive and user-friendly interfaces.</td></tr>
-<tr><td><font color="#E9A9CA">04</font></td><td>🤖 Currently exploring Artificial Intelligence and Machine Learning.</td></tr>
-<tr><td><font color="#E9A9CA">05</font></td><td>🌱 Always learning, experimenting and improving my development skills.</td></tr>
-<tr><td><font color="#E9A9CA">06</font></td><td>🤝 Interested in open-source contributions and collaborative development.</td></tr>
+<font color="#B9A0D0" size="2">
+MY INTERESTS · MY CREATIVE SIDE · MY DEVELOPMENT JOURNEY
+</font>
+
+<br/><br/>
+
+<table width="95%" border="1" bordercolor="#49394D" cellpadding="12" cellspacing="0">
+
+<tr>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/laptop-coding.png" width="35"/>
+<h3><font color="#E9A9CA">DEVELOPMENT</font></h3>
+<font color="#E4DCE8" size="2">
+Building web applications and exploring full-stack technologies.
+</font>
+<br/><br/>
+</td>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/color-palette.png" width="35"/>
+<h3><font color="#E9A9CA">UI / UX</font></h3>
+<font color="#E4DCE8" size="2">
+Creating responsive, intuitive and user-friendly experiences.
+</font>
+<br/><br/>
+</td>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/artificial-intelligence.png" width="35"/>
+<h3><font color="#E9A9CA">AI / ML</font></h3>
+<font color="#E4DCE8" size="2">
+Exploring Artificial Intelligence and Machine Learning.
+</font>
+<br/><br/>
+</td>
+
+</tr>
+
+<tr>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/github.png" width="35"/>
+<h3><font color="#E9A9CA">OPEN SOURCE</font></h3>
+<font color="#E4DCE8" size="2">
+Contributing to projects and learning through real-world code.
+</font>
+<br/><br/>
+</td>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/conference.png" width="35"/>
+<h3><font color="#E9A9CA">COLLABORATION</font></h3>
+<font color="#E4DCE8" size="2">
+Sharing ideas, working with people and building together.
+</font>
+<br/><br/>
+</td>
+
+<td width="33%" bgcolor="#241C2B" align="center">
+<br/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/book.png" width="35"/>
+<h3><font color="#E9A9CA">CONTINUOUS LEARNING</font></h3>
+<font color="#E4DCE8" size="2">
+Staying curious, experimenting and improving every day.
+</font>
+<br/><br/>
+</td>
+
+</tr>
+
 </table>
 
 <br/>
+
+<font color="#E9A9CA" size="2">
+✦ BUILD · CREATE · EXPLORE · REPEAT ✦
+</font>
+
+<br/><br/>
+
 </td>
 </tr>
 </table>
@@ -134,7 +206,6 @@ and solving real-world problems through code.
 </table>
 
 </div>
-
 
 <!-- profilescape:start -->
 
