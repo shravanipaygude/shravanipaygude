@@ -7,7 +7,7 @@
   />
 </div>
 
-<!-- NEW INTRO SECTION -->
+<!-- INTRO SECTION -->
 
 <div align="center">
 
@@ -69,7 +69,7 @@ and solving real-world problems through code.
 <h2>A little about what drives me.</h2>
 
 <font color="#B9A0D0" size="2">
-MY INTERESTS · MY CREATIVE SIDE · MY DEVELOPMENT JOURNEY
+MY INTERESTS · MY SKILLS · MY DEVELOPMENT JOURNEY
 </font>
 
 <br/><br/>
@@ -80,30 +80,30 @@ MY INTERESTS · MY CREATIVE SIDE · MY DEVELOPMENT JOURNEY
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/laptop-coding.png" width="35"/>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/laptop-coding.png" width="35" alt="Development"/>
 <h3><font color="#E9A9CA">DEVELOPMENT</font></h3>
 <font color="#E4DCE8" size="2">
-Building web applications and exploring full-stack technologies.
+Building full-stack applications and exploring web technologies.
 </font>
 <br/><br/>
 </td>
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/color-palette.png" width="35"/>
-<h3><font color="#E9A9CA">UI / UX</font></h3>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/brain.png" width="35" alt="DSA"/>
+<h3><font color="#E9A9CA">DSA & ALGORITHMS</font></h3>
 <font color="#E4DCE8" size="2">
-Creating responsive, intuitive and user-friendly experiences.
+Strengthening logic and solving computational problems.
 </font>
 <br/><br/>
 </td>
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/artificial-intelligence.png" width="35"/>
-<h3><font color="#E9A9CA">AI / ML</font></h3>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/database.png" width="35" alt="Database Management"/>
+<h3><font color="#E9A9CA">DATABASE MANAGEMENT</font></h3>
 <font color="#E4DCE8" size="2">
-Exploring Artificial Intelligence and Machine Learning.
+Working with databases, data organisation and efficient data handling.
 </font>
 <br/><br/>
 </td>
@@ -114,42 +114,41 @@ Exploring Artificial Intelligence and Machine Learning.
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/github.png" width="35"/>
-<h3><font color="#E9A9CA">OPEN SOURCE</font></h3>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/combo-chart.png" width="35" alt="Data Analytics"/>
+<h3><font color="#E9A9CA">DATA ANALYTICS</font></h3>
 <font color="#E4DCE8" size="2">
-Contributing to projects and learning through real-world code.
+Discovering patterns, insights and data-driven solutions.
 </font>
 <br/><br/>
 </td>
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/conference.png" width="35"/>
-<h3><font color="#E9A9CA">COLLABORATION</font></h3>
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/artificial-intelligence.png" width="35" alt="AI and Machine Learning"/>
+<h3><font color="#E9A9CA">AI / MACHINE LEARNING</font></h3>
 <font color="#E4DCE8" size="2">
-Sharing ideas, working with people and building together.
+Exploring intelligent systems and predictive models.
 </font>
 <br/><br/>
 </td>
 
 <td width="33%" bgcolor="#241C2B" align="center">
 <br/>
-<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/book.png" width="35"/>
-<h3><font color="#E9A9CA">CONTINUOUS LEARNING</font></h3>
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/github.png" width="35" alt="Open Source"/>
+<h3><font color="#E9A9CA">OPEN SOURCE & HACKATHONS</font></h3>
 <font color="#E4DCE8" size="2">
-Staying curious, experimenting and improving every day.
+Contributing, collaborating and building innovative solutions.
 </font>
 <br/><br/>
 </td>
 
 </tr>
-
 </table>
 
 <br/>
 
 <font color="#E9A9CA" size="2">
-✦ BUILD · CREATE · EXPLORE · REPEAT ✦
+✦ BUILD · SOLVE · ANALYSE · INNOVATE ✦
 </font>
 
 <br/><br/>
@@ -216,6 +215,7 @@ Staying curious, experimenting and improving every day.
 ## 🌍 Open Source Contributions
 
 ### BreakLab
+
 **[PR #67 – Accept trailing slashes in hash routes](https://github.com/d1vyom/BreakLab/pull/67)** · <img src="https://img.shields.io/badge/Merged-success?style=flat-square" alt="Merged"/>
 
 - Improved hash-based route handling to support trailing slashes.
@@ -234,7 +234,7 @@ Staying curious, experimenting and improving every day.
 I'm always open to learning, collaborating and connecting with fellow developers!
 
 - GitHub: [@shravanipaygude](https://github.com/shravanipaygude)
-- LinkedIn: [[shravanipaygude](https://www.linkedin.com/in/shravanipaygude)]
+- LinkedIn: [shravanipaygude](https://www.linkedin.com/in/shravanipaygude)
 - Portfolio: [Add your portfolio URL]
 
 ---
