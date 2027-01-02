@@ -213,45 +213,176 @@ Contributing, collaborating and building innovative solutions.
 <!-- profilescape:end -->
 
 
-## 💻 Projects & Achievements
+<!-- OPEN SOURCE & SWoC -->
 
-### OpsHub — Operations Management Platform
-- Worked on frontend development for an enterprise operations management platform.
-- Developed distribution dashboard interfaces and management workflows.
-- Worked with React, Vite, Tailwind CSS and Recharts.
+<table width="100%" border="1" bordercolor="#D98DB5" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#D98DB5" height="32">
+<font color="#17151D"><b>&nbsp; 04 / OPEN_SOURCE.exe</b></font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#17151D" align="center">
 
-### Online Food Delivery Analytics
-- Built a data analytics project using PostgreSQL and Python ETL.
-- Designed a Star Schema for analytical data modelling.
-- Explored OLAP operations including Roll-up, Drill-down, Slice, Dice and Pivot.
+<br/>
 
-### Hackathons & Recognition
-- Selected for Smart India Hackathon 2025.
-- Finalist at VESIT-ISTE Ideathon.
-- Secured a Top 15 position at SYRUS Hackathon — CodeCell VESIT.
+<h2>Open Source & Community</h2>
 
-## 📚 Currently Exploring
+<font color="#B9A0D0" size="2">
+LEARN · CONTRIBUTE · COLLABORATE
+</font>
 
-- Data Structures & Algorithms
-- Database Management and SQL
-- Data Analytics and Data Visualisation
-- Frontend Development and UI/UX
-- Artificial Intelligence & Machine Learning
-- Open-source development and collaborative projects
+<br/><br/>
 
-## 🌐 Let's Connect
+<table width="90%" cellpadding="10">
+<tr>
+<td align="center" width="20%">
+<img src="https://img.icons8.com/fluency-systems-regular/48/ff8fc7/github.png" width="38" alt="GitHub"/>
+</td>
+<td align="left">
+<h3><font color="#E9A9CA">Social Winter of Code (SWoC)</font></h3>
+<font color="#E4DCE8" size="2">
+Exploring open-source projects, collaborating with developers and gaining hands-on experience with real-world codebases through SWoC.
+</font>
+</td>
+</tr>
 
-I'm always excited to connect with developers, exchange ideas, collaborate on projects and explore new opportunities!
+<tr>
+<td align="center">
+<img src="https://img.icons8.com/fluency-systems-regular/48/c6a8ea/code-fork.png" width="38" alt="Open Source"/>
+</td>
+<td align="left">
+<h3><font color="#E9A9CA">Open Source Contributions</font></h3>
+<font color="#E4DCE8" size="2">
+Learning to navigate repositories, work with Git and GitHub, solve issues and contribute to collaborative projects.
+</font>
+</td>
+</tr>
+</table>
 
-<p align="left">
-  <a href="https://github.com/shravanipaygude">
-    <img src="https://img.shields.io/badge/GitHub-Shravani-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shravanipaygude">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+<br/>
 
----
+<a href="https://github.com/shravanipaygude">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-⭐ Thanks for visiting my profile!
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- CURRENTLY EXPLORING -->
+
+<table width="100%" border="1" bordercolor="#B9A0D0" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#B9A0D0" height="32">
+<font color="#17151D"><b>&nbsp; 05 / CURRENTLY_EXPLORING.log</b></font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#17151D" align="center">
+
+<br/>
+
+<h2>Always learning. Always building.</h2>
+
+<table width="90%" cellpadding="8">
+<tr>
+<td width="50%" align="center">
+<font color="#E9A9CA"><b>01 / DSA & ALGORITHMS</b></font>
+<br/>
+<font color="#E4DCE8" size="2">Logic, problem solving and coding practice.</font>
+</td>
+<td width="50%" align="center">
+<font color="#B9A0D0"><b>02 / DATABASE MANAGEMENT</b></font>
+<br/>
+<font color="#E4DCE8" size="2">SQL, database design and data organisation.</font>
+</td>
+</tr>
+<tr>
+<td align="center">
+<font color="#B9A0D0"><b>03 / DATA ANALYTICS</b></font>
+<br/>
+<font color="#E4DCE8" size="2">Data exploration and meaningful insights.</font>
+</td>
+<td align="center">
+<font color="#E9A9CA"><b>04 / AI & MACHINE LEARNING</b></font>
+<br/>
+<font color="#E4DCE8" size="2">Intelligent systems and predictive models.</font>
+</td>
+</tr>
+<tr>
+<td align="center">
+<font color="#E9A9CA"><b>05 / FRONTEND DEVELOPMENT</b></font>
+<br/>
+<font color="#E4DCE8" size="2">Modern interfaces and user experiences.</font>
+</td>
+<td align="center">
+<font color="#B9A0D0"><b>06 / OPEN SOURCE</b></font>
+<br/>
+<font color="#E4DCE8" size="2">Community projects and collaboration.</font>
+</td>
+</tr>
+</table>
+
+<br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- CONNECT -->
+
+<table width="100%" border="1" bordercolor="#D98DB5" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#D98DB5" height="32">
+<font color="#17151D"><b>&nbsp; 06 / LET'S_CONNECT.exe</b></font>
+</td>
+</tr>
+<tr>
+<td bgcolor="#17151D" align="center">
+
+<br/>
+
+<h2>Let's connect!</h2>
+
+<font color="#E4DCE8">
+Always happy to connect, exchange ideas and collaborate
+with people who love building things.
+</font>
+
+<br/><br/>
+
+<a href="https://github.com/shravanipaygude">
+<img src="https://img.shields.io/badge/GitHub-Shravani-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+&nbsp;
+
+<a href="https://www.linkedin.com/in/shravanipaygude">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<font color="#E9A9CA" size="2">
+✦ THANKS FOR STOPPING BY MY DIGITAL SPACE ✦
+</font>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+<sub>© SHRAVANI'S DIGITAL SPACE · MADE WITH CURIOSITY ♡</sub>
+</div>
+
