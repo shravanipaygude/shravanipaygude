@@ -212,30 +212,45 @@ Contributing, collaborating and building innovative solutions.
 
 <!-- profilescape:end -->
 
-## 🌍 Open Source Contributions
 
-### BreakLab
+## 💻 Projects & Achievements
 
-**[PR #67 – Accept trailing slashes in hash routes](https://github.com/d1vyom/BreakLab/pull/67)** · <img src="https://img.shields.io/badge/Merged-success?style=flat-square" alt="Merged"/>
+### OpsHub — Operations Management Platform
+- Worked on frontend development for an enterprise operations management platform.
+- Developed distribution dashboard interfaces and management workflows.
+- Worked with React, Vite, Tailwind CSS and Recharts.
 
-- Improved hash-based route handling to support trailing slashes.
-- Added Playwright regression tests for valid and invalid routes.
-- Contributed to an existing React and TypeScript codebase.
+### Online Food Delivery Analytics
+- Built a data analytics project using PostgreSQL and Python ETL.
+- Designed a Star Schema for analytical data modelling.
+- Explored OLAP operations including Roll-up, Drill-down, Slice, Dice and Pivot.
 
-## 📚 Currently Learning
+### Hackathons & Recognition
+- Selected for Smart India Hackathon 2025.
+- Finalist at VESIT-ISTE Ideathon.
+- Secured a Top 15 position at SYRUS Hackathon — CodeCell VESIT.
 
+## 📚 Currently Exploring
+
+- Data Structures & Algorithms
+- Database Management and SQL
+- Data Analytics and Data Visualisation
+- Frontend Development and UI/UX
 - Artificial Intelligence & Machine Learning
-- Frontend development and UI/UX
-- Data Structures and Algorithms
-- Open-source development
+- Open-source development and collaborative projects
 
-## 🤝 Let's Connect
+## 🌐 Let's Connect
 
-I'm always open to learning, collaborating and connecting with fellow developers!
+I'm always excited to connect with developers, exchange ideas, collaborate on projects and explore new opportunities!
 
-- GitHub: [@shravanipaygude](https://github.com/shravanipaygude)
-- LinkedIn: [shravanipaygude](https://www.linkedin.com/in/shravanipaygude)
-- Portfolio: [Add your portfolio URL]
+<p align="left">
+  <a href="https://github.com/shravanipaygude">
+    <img src="https://img.shields.io/badge/GitHub-Shravani-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/shravanipaygude">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
